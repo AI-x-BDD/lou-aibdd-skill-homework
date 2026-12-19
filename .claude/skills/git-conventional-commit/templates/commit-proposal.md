@@ -1,0 +1,5 @@
+| 編號 | commit message | 修改列表 |
+| --- | --- | --- |
+| {{COMMIT_NUMBER}} | {{COMMIT_MESSAGE}} | [{{CHANGE_TYPE_1}}]{{SINGLE_FILE_PATH_AND_OPTIONAL_LINE_RANGE_1}} |
+|  |  | [{{CHANGE_TYPE_2}}]{{SINGLE_FILE_PATH_AND_OPTIONAL_LINE_RANGE_2}} |
+|  |  | [{{CHANGE_TYPE_3}}]{{SINGLE_FILE_PATH_AND_OPTIONAL_LINE_RANGE_3}} |
